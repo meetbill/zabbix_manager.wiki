@@ -3,3 +3,25 @@
 > * 【部署server】 [zabbix_docker化安装](https://github.com/BillWang139967/zabbix_install/wiki/docker)
 > * 【部署agent】[批量化工具X_batch](https://github.com/BillWang139967/xbatch)
 > * 【管理zabbix server】[zabbix_manager](https://github.com/BillWang139967/zabbix_manager)
+
+目录
+
+* 使用前阅读
+  * [说明](https://github.com/BillWang139967/zabbix_manager/wiki/introduction)
+  * [安装及配置](https://github.com/BillWang139967/zabbix_manager/wiki/install)
+* zabbix api 使用
+  * [运行及帮助](https://github.com/BillWang139967/zabbix_manager/wiki/api_use)
+  * [hostgroup 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_hostgroup)
+  * [host 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_host)
+  * [用户管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_user)
+  * [报警方式管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_mediatype)
+  * [template 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_template)
+  * [action 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_action)
+  * [切换zabbix机器](https://github.com/BillWang139967/zabbix_manager/wiki/api_alter)
+* sh_menu
+  * [sh_menu 使用](https://github.com/BillWang139967/zabbix_manager/wiki/sh_menu)
+* 应用场景
+  * [zabbix 安装后一键配置](https://github.com/BillWang139967/zabbix_manager/wiki/app_config)
+  * [zabbix 日常使用报表](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)
+  * [查看最近问题](https://github.com/BillWang139967/zabbix_manager/wiki/app_issues)
+  * [预估mysql使用空间](https://github.com/BillWang139967/zabbix_manager/wiki/app_mysql)
