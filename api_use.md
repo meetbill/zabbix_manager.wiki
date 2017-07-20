@@ -23,7 +23,8 @@ hostgroup_create(self, hostgroupName) method of __main__.zabbix_api instance
     create a hostgroup
     [eg1]./zabbix_api.py hostgroup_create "ceshi_hostgroup"
 ```
-其他
+### 其他
+
 如果要测试zabbix是否可以连接
 ```
 [root@Linux ~]# json='{"jsonrpc":"2.0","method":"apiinfo.version","id":1,"auth":null,"params":{}}'               
