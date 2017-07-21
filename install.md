@@ -1,4 +1,4 @@
-## 安装
+## 1 安装
 ```
 #git clone https://github.com/BillWang139967/zabbix_manager.git
 #cd zabbix_manager
@@ -16,10 +16,17 @@ fatal: HTTP request failed
 ```
 #git config --global http.sslVerify false
 ```
-## 配置
+## 2 配置
 
-配置文件位置
-/etc/zabbix_tool/zabbix_config.ini
+### 2.1 配置文件位置
+
+* /etc/zabbix_tool/zabbix_config.ini(连接zabbix server服务配置)
+* /etc/zabbix_tool/zabbix_setting.ini(额外配置)
+
+### 2.2 配置连接zabbix server
+
+配置文件:/etc/zabbix_tool/zabbix_config.ini
+
 注意，配置时将配置配置在[zabbixserver]字段下
 ```
 [zabbixserver]----------------------默认连接(可通过--profile选择连接的zabbix)
@@ -36,4 +43,14 @@ password = zabbix-------------------zabbix web管理员密码
 #user = admin
 #password = zabbix
 ################################# 
+```
+### 2.3 额外配置
+
+搭建zabbix server时使用的`lnmp`(即前端使用的nginx)时则不需要进行以下操作，前端使用的`apache`时需要进行操作
+
+配置文件:/etc/zabbix_tool/zabbix_setting.ini
+
+修改如下
+```
+apache=True
 ```
