@@ -1,16 +1,26 @@
-## 日常使用报表
+# 日常使用报表
 
-加个crontab，可以定期导出报表哦，
+加个crontab，可以定期导出报表哦
 
-* item在一段时间内的最高值、平均值、最小值等
-* item支持模糊搜索
+`注意：`日常使用报表需要zabbix server 3.0.x 以上支持(程序中会调用 3.0.x  新增的 trend_get 接口支持)
+
+## 1 报表功能
+
+__日常使用报表可以输出一段时间内特定的item(模糊搜索)在最高值、平均值、最小值，并将其输出到excel表格中__
+***
+
+
+### 1.1 输出内容相关
+
+* item 模糊搜索
   * (1)对监控名称进行分隔符分割后，进行完全匹配，如某个监控项名称为“CPU idle time” 则搜索CPU即可匹配，搜索CP，则不匹配
   * (2)--sign 设置分割符，默认以“ ”(空格)分割，如某个监控项名称为“CPU_idle_time” 则搜索CPU相关的监控项，同时加“--sign _”参数
-* 文件系统的使用情况等
-* 支持选择特定主机组或者主机
+* --hostgroupid，--hostid 选择特定主机组或者主机
+### 1.2 导出 excel 报表相关
+* --xls /tmp/ceshi.xls 导出excel文档，名字为ceshi.xls
+* --title title_name   导出excel文档的头标题
 
-注意：日常使用报表需要zabbix server 3.0.x 以上支持(程序中会调用 3.0.x  新增的 trend_get 接口支持)
-
+## 2 报表实例
 ### 通过--hostgroupid，--hostid选择特定主机
 ```
 [root@Linux ~]#zabbix_api --report "CPU" "2016-12-01 00:00:00" "2017-01-01 00:00:00" --table --hostid 10084
@@ -31,6 +41,7 @@
 +--------+-------+--------------------+---------+---------+---------+
 ```
 输出显示时加--xls /tmp/ceshi.xls可以导出excel文件到/tmp目录
+![report](https://github.com/BillWang139967/zabbix_manager/blob/master/images/report_xls.jpg)
 
 ### 实例
 默认监控项名称是以空格分隔的，假如要搜索的字符串是以其他字符串分割，可以通过 “--sign 分隔符”进行设置分隔符
