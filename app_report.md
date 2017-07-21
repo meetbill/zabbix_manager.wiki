@@ -21,7 +21,7 @@ __日常使用报表可以输出一段时间内特定的item(模糊搜索)在最
 * --title title_name   导出excel文档的头标题
 
 ## 2 报表实例
-### 通过--hostgroupid，--hostid选择特定主机
+### 2.1通过--hostgroupid，--hostid选择特定主机
 ```
 [root@Linux ~]#zabbix_api --report "CPU" "2016-12-01 00:00:00" "2017-01-01 00:00:00" --table --hostid 10084
 1.2.2
@@ -40,10 +40,10 @@ __日常使用报表可以输出一段时间内特定的item(模糊搜索)在最
 | 10084  | ceshi | CPU user time      | 0.2007  | 45.491  | 1.1232  |
 +--------+-------+--------------------+---------+---------+---------+
 ```
-输出显示时加--xls /tmp/ceshi.xls可以导出excel文件到/tmp目录
+### 2.2 输出显示时加--xls /tmp/ceshi.xls可以导出excel文件到/tmp目录
 ![report](https://github.com/BillWang139967/zabbix_manager/blob/master/images/report_xls.jpg)
 
-### 实例
+### 2.3 设置模糊搜索分隔符
 默认监控项名称是以空格分隔的，假如要搜索的字符串是以其他字符串分割，可以通过 “--sign 分隔符”进行设置分隔符
 ```
 [root@Linux ~]# zabbix_api --report "Cpu" "2017-01-01 00:00:00" "2017-03-01 00:00:00"  --table --sign _
@@ -55,4 +55,17 @@ ALL
 │ 10084  │ Zabbix server │ Cpu_load │ 0   │ 0   │ 0   │
 │ 10084  │ Zabbix server │ Cpu_ceshi│ 0   │ 0   │ 0   │
 └────────┴───────────────┴──────────┴─────┴─────┴─────┘
+```
+### 2.4 设置输出excel表title
+此项需要--xls 参数为前提
+
+设置excel表title为 `--title itle_name`
+
+### 2.5 设置输出excel时是否输出logo
+
+设置`/etc/zabbix_tool/zabbix_setting.ini`
+
+此参数默认为设置为`True`即显示状态
+```
+logo_show = True
 ```
