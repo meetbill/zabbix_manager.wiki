@@ -30,13 +30,3 @@ hostgroup_create(self, hostgroupName) method of __main__.zabbix_api instance
 * log默认存储个数为3个
 
 执行程序时加 -d选项可将日志信息打到标准输出一份
-### 其他
-
-如果要测试zabbix是否可以连接
-```
-[root@Linux ~]# json='{"jsonrpc":"2.0","method":"apiinfo.version","id":1,"auth":null,"params":{}}'               
-[root@Linux ~]# ip=127.0.0.1
-[root@Linux ~]# curl -w '\n' -s -X POST -H 'Content-Type: application/json-rpc' -d "$json" http://$ip/api_jsonrpc.php
----------------------------------------------------------以下为输出结果
-{"jsonrpc":"2.0","result":"3.0.6","id":1}
-```
