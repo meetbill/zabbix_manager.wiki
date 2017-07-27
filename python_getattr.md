@@ -1,6 +1,6 @@
-## __getattr__
+## `__getattr__`
 
-__getattr__ 为内置方法，当使用点号获取实例属性时，如果属性不存在就自动调用__getattr__方法
+`__getattr__` 为内置方法，当使用点号获取实例属性时，如果属性不存在就自动调用__getattr__方法
 
 ```
 #!/usr/bin/python
