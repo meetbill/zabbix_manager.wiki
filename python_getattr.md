@@ -2,9 +2,9 @@
 
 __getattr__ 为内置方法，当使用点号获取实例属性时，如果属性不存在就自动调用__getattr__方法
 
-此方法在[ZabbixTool/lib_zabbix/w_lib/zabbix_api_lib.py]中使用
-
 ```
+#!/usr/bin/python
+#coding=utf8
 #定义一个测试类  
 class MyClass:  
     #重点在这里！  
@@ -21,3 +21,7 @@ c = MyClass()
 kwargs={"meetbill":"wangbin"}
 c.Test(**kwargs) 
 ```
+
+***
+
+**注**: 此方法在`[ZabbixTool/lib_zabbix/w_lib/zabbix_api_lib.py]`中使用
