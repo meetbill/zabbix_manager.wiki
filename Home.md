@@ -22,7 +22,8 @@
   * [sh_menu 使用](https://github.com/BillWang139967/zabbix_manager/wiki/sh_menu)
 * 应用场景
   * [zabbix 安装后一键配置](https://github.com/BillWang139967/zabbix_manager/wiki/app_config)
-  * [zabbix 日常使用报表(根据item模糊查询)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)
+  * [zabbix 日常使用报表(根据item名字模糊查询)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)
+  * [zabbix 日常使用报表(根据application名字进行特定搜索)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_app)
   * [zabbix 可用性报表](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_available)
   * [查看最近问题](https://github.com/BillWang139967/zabbix_manager/wiki/app_issues)
   * [预估mysql使用空间](https://github.com/BillWang139967/zabbix_manager/wiki/app_mysql)
