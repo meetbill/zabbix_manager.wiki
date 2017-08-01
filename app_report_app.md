@@ -28,6 +28,8 @@
 ## 2 报表实例
 ### 2.1 选择特定主机
 
+[查询特定host 的 application 列表](https://github.com/BillWang139967/zabbix_manager/wiki/api_application)
+
 通过--hostgroupid，--hostid选择特定主机
 
 ```
