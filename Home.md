@@ -18,7 +18,7 @@
   * [template 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_template)
   * [action 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_action)
   * [切换zabbix机器](https://github.com/BillWang139967/zabbix_manager/wiki/api_alter)
-  * [application 查询](https://github.com/BillWang139967/zabbix_manager/wiki/api_application)
+  * [application 查询(根据application导出报表时使用)](https://github.com/BillWang139967/zabbix_manager/wiki/api_application)
 * sh_menu
   * [sh_menu 使用](https://github.com/BillWang139967/zabbix_manager/wiki/sh_menu)
 * 应用场景
