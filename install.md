@@ -1,3 +1,16 @@
+## 安装及配置
+
+
+<!-- vim-markdown-toc GFM -->
+* [1 安装](#1-安装)
+* [2 配置](#2-配置)
+    * [2-1 配置文件位置](#2-1-配置文件位置)
+    * [2-2 配置连接zabbix server](#2-2-配置连接zabbix-server)
+    * [2-3 额外配置](#2-3-额外配置)
+* [3 测试](#3-测试)
+
+<!-- vim-markdown-toc -->
+
 ## 1 安装
 ```
 #git clone https://github.com/BillWang139967/zabbix_manager.git
@@ -18,12 +31,12 @@ fatal: HTTP request failed
 ```
 ## 2 配置
 
-### 2.1 配置文件位置
+### 2-1 配置文件位置
 
 * /etc/zabbix_tool/zabbix_config.ini(连接zabbix server服务配置)
 * /etc/zabbix_tool/zabbix_setting.ini(额外配置)
 
-### 2.2 配置连接zabbix server
+### 2-2 配置连接zabbix server
 
 配置文件:/etc/zabbix_tool/zabbix_config.ini
 
@@ -44,13 +57,23 @@ password = zabbix-------------------zabbix web管理员密码
 #password = zabbix
 ################################# 
 ```
-### 2.3 额外配置
+### 2-3 额外配置
 
 搭建zabbix server时使用的`lnmp`(即前端使用的nginx)时则不需要进行以下操作，前端使用的`apache`时需要进行操作
-
+    
 配置文件:/etc/zabbix_tool/zabbix_setting.ini
 
 修改如下
 ```
 apache=True
+```
+## 3 测试
+
+```
+zabbix_api hostgroup_get --table
+```
+有 404 错误时，请使用以下方法测试下
+```
+curl -i http://IP:端口/api_jsonrpc.php
+curl -i http://IP:端口/zabbix/api_jsonrpc.php
 ```
