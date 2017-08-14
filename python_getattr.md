@@ -25,3 +25,5 @@ c.Test(**kwargs)
 ***
 
 **注**: 此方法在`[ZabbixTool/lib_zabbix/w_lib/zabbix_api_lib.py]`中使用
+
+*args 和 **kwargs是python中的可变参数。*args表示任何多个无名参数，它是一个tuple；**kwargs表示关键字参数，它是一个dict
