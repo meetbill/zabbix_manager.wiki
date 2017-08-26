@@ -36,7 +36,7 @@
 * 选择特定主机组或者主机
   * --hostgroupid，--hostid 选择特定主机组或者主机
 * 导出 excel 报表相关
-  * --xls /tmp/ceshi.xls 导出excel文档，名字为ceshi.xls
+  * --xls /tmp/ceshi.xls 导出excel文档，名字为ceshi.xls，因程序会切换工作路径，此块最好使用`绝对路径`
   * --title title_name   导出excel文档的头标题
 * 输出内容相关
   * --sort num 对设置的列进行升序输出，通过`--desc`可以将升序修改为降序
