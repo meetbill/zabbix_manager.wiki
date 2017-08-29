@@ -62,3 +62,7 @@ zabbix version:[3.0.4]
 +--------+---------------+-----------------------------------+--------+----------+----------+
 ```
 其他方法和参数和[日常使用报表(根据item名字模糊搜索)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)类似
+
+## 相关
+
+* [item 查询](https://github.com/BillWang139967/zabbix_manager/wiki/api_item)
