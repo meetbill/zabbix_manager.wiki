@@ -32,6 +32,7 @@
   * [预估mysql使用空间](https://github.com/BillWang139967/zabbix_manager/wiki/app_mysql)
 * 拓展阅读
   * [zabbix_manager 中使用的 python 奇淫技巧](https://github.com/BillWang139967/zabbix_manager/wiki/python_skill)
+  * [日常使用报表二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/sec_dev)
 * 待做事项及更新列表
   * [todo](https://github.com/BillWang139967/zabbix_manager/wiki/todo)
   * [更新列表](https://github.com/BillWang139967/zabbix_manager/wiki/update_list)
