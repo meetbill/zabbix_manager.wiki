@@ -50,18 +50,6 @@ zabbix version:[3.0.4]
 
 通过--hostgroupid，--hostid选择特定主机
 
-```
-[root@Linux ~]#zabbix_api --report_app "vfs.fs.size[/,pfree]" "2016-12-01 00:00:00" "2017-01-01 00:00:00" --table --hostid 10084
-zabbix_manager:[1.2.11]
-zabbix version:[3.0.4]
-主机:Zabbix server
-主机组:无
-+--------+---------------+-----------------------------------+--------+----------+----------+
-| hostid | name          | itemName                          | min    | max      | avg      |
-+--------+---------------+-----------------------------------+--------+----------+----------+
-| 10084  | Zabbix server | Free disk space on / (percentage) | 73.29% | 73.2913% | 73.2909% |
-+--------+---------------+-----------------------------------+--------+----------+----------+
-```
 其他方法和参数和[日常使用报表(根据item名字模糊搜索)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)类似
 
 ## 相关
