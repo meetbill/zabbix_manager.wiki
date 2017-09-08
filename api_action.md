@@ -26,7 +26,7 @@ sum:  7
 ```
 ServerActive=66.175.222.222
 Hostname=auto-reg-test01
-HostMetadataItem=system.uname
+HostMetadata=Linux
 ```
 (2)server
 
