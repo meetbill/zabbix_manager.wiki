@@ -28,7 +28,7 @@ zabbix_api action_trigger_create "trigger_action" "op_group" "alerts"
 * 创建 agent 自动注册
 * 添加模板
 * 安装 agent 自动添加到对应群组(此步骤在 agent 机器上执行)---------传[server_ip]、[主机名]、[hostmeta]参数
-* 将对应的模板关联到指定机器-----------【此步目前需要获取到 hostid ，正考虑与 hostname 兼容】
+* 将对应的模板关联到指定机器
 ### 2.2 操作
 * 创建变量
    ```
@@ -57,9 +57,9 @@ zabbix_api action_trigger_create "trigger_action" "op_group" "alerts"
    zabbix_api template_import /home/templates/templates_mongodb.xml
    ```
 
-* 每台机器关联对应模板(待改进)
+* 每台机器关联对应模板
    ```
-   zabbix_api hosts_template_link "业务-Mongodb-自动发现" --hostid 10108
+   zabbix_api hosts_template_link "业务-Mongodb-自动发现" --hostid 10108或者主机名
    ```
 
 
