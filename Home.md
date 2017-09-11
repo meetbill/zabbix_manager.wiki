@@ -13,6 +13,7 @@
   * [运行及帮助](https://github.com/BillWang139967/zabbix_manager/wiki/api_use)
   * [hostgroup 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_hostgroup)
   * [host 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_host)
+  * [host 查询(测试 `--hostid`/`--hostgroupid` 使用)](https://github.com/BillWang139967/zabbix_manager/wiki/api_hostlist)
   * [用户管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_user)
   * [报警方式管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_mediatype)
   * [template 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_template)
