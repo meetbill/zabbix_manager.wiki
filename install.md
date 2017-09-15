@@ -3,15 +3,18 @@
 
 <!-- vim-markdown-toc GFM -->
 * [1 安装](#1-安装)
+    * [1.1 git 下载](#11-git-下载)
+    * [1.2 curl 下载](#12-curl-下载)
 * [2 配置](#2-配置)
-    * [2-1 配置文件位置](#2-1-配置文件位置)
-    * [2-2 配置连接zabbix server](#2-2-配置连接zabbix-server)
-    * [2-3 额外配置](#2-3-额外配置)
+    * [2.1 配置文件位置](#21-配置文件位置)
+    * [2.2 配置连接zabbix server](#22-配置连接zabbix-server)
+    * [2.3 额外配置](#23-额外配置)
 * [3 测试](#3-测试)
 
 <!-- vim-markdown-toc -->
 
 ## 1 安装
+### 1.1 git 下载
 ```
 #git clone https://github.com/BillWang139967/zabbix_manager.git
 #cd zabbix_manager
@@ -29,14 +32,19 @@ fatal: HTTP request failed
 ```
 #git config --global http.sslVerify false
 ```
+### 1.2 curl 下载
+```
+#curl -o zabbix_manager.zip https://codeload.github.com/BillWang139967/zabbix_manager/zip/master
+#unzip zabbix_manager.zip
+```
 ## 2 配置
 
-### 2-1 配置文件位置
+### 2.1 配置文件位置
 
 * /etc/zabbix_tool/zabbix_config.ini(连接zabbix server服务配置)
 * /etc/zabbix_tool/zabbix_setting.ini(额外配置)
 
-### 2-2 配置连接zabbix server
+### 2.2 配置连接zabbix server
 
 配置文件:/etc/zabbix_tool/zabbix_config.ini
 
@@ -57,7 +65,7 @@ password = zabbix-------------------zabbix web管理员密码
 #password = zabbix
 ################################# 
 ```
-### 2-3 额外配置
+### 2.3 额外配置
 
 搭建zabbix server时使用的`lnmp`(即前端使用的nginx)时则不需要进行以下操作，前端使用的`apache`时需要进行操作
     
