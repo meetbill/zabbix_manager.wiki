@@ -31,6 +31,7 @@
   * [zabbix 可用性报表](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_available)
   * [查看最近问题](https://github.com/BillWang139967/zabbix_manager/wiki/app_issues)
   * [预估mysql使用空间](https://github.com/BillWang139967/zabbix_manager/wiki/app_mysql)
+  * [获取 zabbix 信息主动上报到其他监控服务](https://github.com/BillWang139967/zabbix_manager/wiki/app_active_reporting)
 * 拓展阅读
   * [zabbix_manager 中使用的 python 奇淫技巧](https://github.com/BillWang139967/zabbix_manager/wiki/python_skill)
   * [日常使用报表二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/sec_dev)
