@@ -1,16 +1,21 @@
 ## 获取 zabbix 信息主动上报到其他监控服务
-### 场景
+### 1 场景
 定时上报固定的监控项信息到已有的监控服务
 
-### 设计思路
-* 生成每台机器的监控列表(python /opt/ZabbixTool/main.py  create_config)
+### 2 设计思路
+主动上报(即程序主动将要监控信息主动上报到监控中心)和被动上报(监控中心直接获取想要的监控项的值)的区别是
+
+`主动上报需要知道需要上传那些监控项`即需要先获取到每台机器需要上报的监控项，然后定时获取 zabbix issues 中的异常值，然后进行上报
+
+### 3 步骤
+* 生成每台机器的监控列表(zabbix_tool  create_config)
     ```
     [功能]
     (1)主机名_IP字典(根据host_list获取)
     (2)主机名_服务名列表(根据item_list获取)
 
     [说明]
-    需要修改 /opt/ZabbixTool/main.py 的 application 名称以及生成的文件路径
+    可以修改 `/etc/zabbix_tool/zabbix_tool.ini` 中 application 名称以及生成的文件路径
     ```
 * 启动定时程序时获取机器列表以及监控列表【读取配置文件】
 * 获取异常主机列表和正常主机列表【zabbix issues 进行获取】
