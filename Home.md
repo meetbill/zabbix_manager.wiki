@@ -21,8 +21,8 @@
   * [切换zabbix机器](https://github.com/BillWang139967/zabbix_manager/wiki/api_alter)
   * [application 查询(根据application导出报表时使用)](https://github.com/BillWang139967/zabbix_manager/wiki/api_application)
   * [item 查询](https://github.com/BillWang139967/zabbix_manager/wiki/api_item)  
-* sh_menu
-  * [sh_menu 使用](https://github.com/BillWang139967/zabbix_manager/wiki/sh_menu)
+* zabbix_menu
+  * [zabbix_menu 使用](https://github.com/BillWang139967/zabbix_manager/wiki/sh_menu)
 * 应用场景
   * [zabbix 安装后一键配置](https://github.com/BillWang139967/zabbix_manager/wiki/app_config)
   * [zabbix 日常使用报表(根据item名字模糊查询)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)
