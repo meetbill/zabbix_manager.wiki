@@ -9,20 +9,23 @@
 * 使用前阅读
   * [说明](https://github.com/BillWang139967/zabbix_manager/wiki/introduction)
   * [安装及配置](https://github.com/BillWang139967/zabbix_manager/wiki/install)
-* zabbix api 使用
-  * [运行及帮助](https://github.com/BillWang139967/zabbix_manager/wiki/api_use)
-  * [hostgroup 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_hostgroup)
-  * [host 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_host)
-  * [host 查询(测试 `--hostid`/`--hostgroupid` 使用)](https://github.com/BillWang139967/zabbix_manager/wiki/api_hostlist)
-  * [用户管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_user)
-  * [报警方式管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_mediatype)
-  * [template 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_template)
-  * [action 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_action)
-  * [切换zabbix机器](https://github.com/BillWang139967/zabbix_manager/wiki/api_alter)
-  * [application 查询(根据application导出报表时使用)](https://github.com/BillWang139967/zabbix_manager/wiki/api_application)
-  * [item 查询](https://github.com/BillWang139967/zabbix_manager/wiki/api_item)  
-* zabbix_menu
-  * [zabbix_menu 使用](https://github.com/BillWang139967/zabbix_manager/wiki/sh_menu)
+* zabbix_manager
+  * zabbix_api 使用
+    * [运行及帮助](https://github.com/BillWang139967/zabbix_manager/wiki/api_use)
+    * [hostgroup 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_hostgroup)
+    * [host 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_host)
+    * [host 查询(测试 `--hostid`/`--hostgroupid` 使用)](https://github.com/BillWang139967/zabbix_manager/wiki/api_hostlist)
+    * [用户管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_user)
+    * [报警方式管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_mediatype)
+    * [template 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_template)
+    * [action 管理](https://github.com/BillWang139967/zabbix_manager/wiki/api_action)
+    * [切换zabbix机器](https://github.com/BillWang139967/zabbix_manager/wiki/api_alter)
+    * [application 查询(根据application导出报表时使用)](https://github.com/BillWang139967/zabbix_manager/wiki/api_application)
+    * [item 查询](https://github.com/BillWang139967/zabbix_manager/wiki/api_item)  
+  * zabbix_menu
+    * [zabbix_menu 使用](https://github.com/BillWang139967/zabbix_manager/wiki/sh_menu)
+  * zabbix_tool
+    * [zabbix_tool 使用](https://github.com/BillWang139967/zabbix_manager/wiki/zabbix_tool)
 * 应用场景
   * [zabbix 安装后一键配置](https://github.com/BillWang139967/zabbix_manager/wiki/app_config)
   * [zabbix 日常使用报表(根据item名字模糊查询)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)
