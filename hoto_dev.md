@@ -20,7 +20,7 @@ issues_dict=zabbix.issues()
 print issues_dict
 ```
 ### 3 注意
-#### 工作路径
+#### 3.1 工作路径
 程序中导入 zabbix_api 时，工作目录会切换为 `/opt/ZabbixTool/lib_zabbix` 路径
 
 获取配置和导出文件时建议使用绝对路径
