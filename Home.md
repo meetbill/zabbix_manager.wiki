@@ -27,14 +27,17 @@
   * zabbix_tool
     * [zabbix_tool 使用](https://github.com/BillWang139967/zabbix_manager/wiki/zabbix_tool)
 * 应用场景
-  * [zabbix 安装后一键配置](https://github.com/BillWang139967/zabbix_manager/wiki/app_config)
-  * [zabbix 日常使用报表(根据item名字模糊查询)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)
-  * [zabbix 日常使用报表(根据application名字进行特定搜索)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_app)
-  * [zabbix 日常使用报表(根据 item key 的正则表达式进行特定搜索)【新】](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_key)
-  * [zabbix 可用性报表](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_available)
+  * 配置
+    * [zabbix 安装后一键配置](https://github.com/BillWang139967/zabbix_manager/wiki/app_config)
+  * 报表
+    * [zabbix 日常使用报表(根据item名字模糊查询)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report)
+    * [zabbix 日常使用报表(根据application名字进行特定搜索)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_app)
+    * [zabbix 日常使用报表(根据 item key 的正则表达式进行特定搜索)【新】](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_key)
+    * [zabbix 可用性报表](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_available)
   * [查看最近问题](https://github.com/BillWang139967/zabbix_manager/wiki/app_issues)
   * [预估mysql使用空间](https://github.com/BillWang139967/zabbix_manager/wiki/app_mysql)
-  * [获取 zabbix 信息主动上报到其他监控服务](https://github.com/BillWang139967/zabbix_manager/wiki/app_active_reporting)
+  * 二次开发
+    * [获取 zabbix 信息主动上报到其他监控服务](https://github.com/BillWang139967/zabbix_manager/wiki/app_active_reporting)
 * 拓展阅读
   * [zabbix_manager 中使用的 python 奇淫技巧](https://github.com/BillWang139967/zabbix_manager/wiki/python_skill)
   * [日常使用报表二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/sec_dev)
