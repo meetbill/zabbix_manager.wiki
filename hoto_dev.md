@@ -38,6 +38,14 @@ print json.dumps(issues_dict,indent=4)
     ]
 }
 ```
+#### 2.4 生成主机名和 IP 字典
+主机名和 host_id 一样都是唯一的，主机名和 IP 的字典一般是需要从 zabbix_server 获取数据的程序在启动时需要获取的内容。
+
+可以通过如下方法生成字典
+```
+
+```
+
 ### 3 注意
 #### 3.1 工作路径
 程序中导入 zabbix_api 时，工作目录会切换为 `/opt/ZabbixTool/lib_zabbix` 路径
