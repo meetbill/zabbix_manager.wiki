@@ -19,6 +19,11 @@ zabbix=zabbix_api(output=False)
 issues_dict=zabbix.issues()
 print issues_dict
 ```
+注:获取到的`issues_dict`是个字典，可以通过以下方法显示的优美点
+```
+import json
+print json.dumps(issues_dict,indent=4)
+```
 ### 3 注意
 #### 3.1 工作路径
 程序中导入 zabbix_api 时，工作目录会切换为 `/opt/ZabbixTool/lib_zabbix` 路径
