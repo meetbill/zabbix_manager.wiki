@@ -43,7 +43,14 @@ print json.dumps(issues_dict,indent=4)
 
 可以通过如下方法生成字典
 ```
-
+host_list=zabbix.host_list()
+    for host in host_list:
+        # host[0]---hostid ,host[1]---hostname,host[2]---hostip
+        hostid=host[0]
+        hostname=host[1]                                                                                                 
+        hostip=host[2]
+        hostname_ip[hostname]=hostip
+print json.dumps(hostname_ip,indent=4)
 ```
 
 ### 3 注意
