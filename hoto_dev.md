@@ -24,6 +24,20 @@ print issues_dict
 import json
 print json.dumps(issues_dict,indent=4)
 ```
+返回值为
+```
+{
+    "主机名1": [
+        "异常监控项1的key", 
+        "异常监控项2的key", 
+        "异常监控项3的key", 
+    ], 
+    "主机名2": [
+        "异常监控项1的key", 
+        "异常监控项2的key", 
+    ]
+}
+```
 ### 3 注意
 #### 3.1 工作路径
 程序中导入 zabbix_api 时，工作目录会切换为 `/opt/ZabbixTool/lib_zabbix` 路径
