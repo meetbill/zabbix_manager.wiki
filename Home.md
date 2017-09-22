@@ -37,6 +37,7 @@
   * 巡检
     * [查看最近问题](https://github.com/BillWang139967/zabbix_manager/wiki/app_issues)
     * [查看机器状态列表(内存/CPU/机器链接状态)](https://github.com/BillWang139967/zabbix_manager/wiki/dev_hosts_info)
+    * [查看机器指定挂载点使用情况(/使用率/总空间/使用量/机器链接状态)](https://github.com/BillWang139967/zabbix_manager/wiki/dev_hosts_device)
   * [预估mysql使用空间](https://github.com/BillWang139967/zabbix_manager/wiki/app_mysql)
   * 二次开发
     * [日常使用报表二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/sec_dev)
