@@ -22,3 +22,4 @@ zabbix version:[3.0.6]
 sum:  6
 ```
 > * 未启用 agent 监控或者监控的 agent 上没有要查询的挂载目录时返回 `-1`
+> * agent 第一次启动时，server 获取 agent 挂载目录的 total 默认是 1 小时检测一遍，所以会有一段时间 `total` 的值显示为 0
