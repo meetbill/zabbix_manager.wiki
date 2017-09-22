@@ -34,7 +34,9 @@
     * [zabbix 日常使用报表(根据application名字进行特定搜索)](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_app)
     * [zabbix 日常使用报表(根据 item key 的正则表达式进行特定搜索)【新】](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_key)
     * [zabbix 可用性报表](https://github.com/BillWang139967/zabbix_manager/wiki/app_report_available)
-  * [查看最近问题](https://github.com/BillWang139967/zabbix_manager/wiki/app_issues)
+  * 巡检
+    * [查看最近问题](https://github.com/BillWang139967/zabbix_manager/wiki/app_issues)
+    * [查看机器状态列表(内存/CPU/机器链接状态)](https://github.com/BillWang139967/zabbix_manager/wiki/dev_hosts_info)
   * [预估mysql使用空间](https://github.com/BillWang139967/zabbix_manager/wiki/app_mysql)
   * 二次开发
     * [日常使用报表二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/sec_dev)
