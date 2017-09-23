@@ -48,7 +48,7 @@
 * 拓展阅读
   * [zabbix_manager 中使用的 python 奇淫技巧](https://github.com/BillWang139967/zabbix_manager/wiki/python_skill)
   * [如何进行二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/hoto_dev)
-  * [相关链接](https://github.com/BillWang139967/zabbix_manager/wiki/link)
+  * [相关项目链接](https://github.com/BillWang139967/zabbix_manager/wiki/link)
 * 待做事项及更新列表
   * [todo](https://github.com/BillWang139967/zabbix_manager/wiki/todo)
   * [更新列表](https://github.com/BillWang139967/zabbix_manager/wiki/update_list)
