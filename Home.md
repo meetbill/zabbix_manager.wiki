@@ -3,6 +3,7 @@
 
 * 使用前阅读
   * [说明](https://github.com/BillWang139967/zabbix_manager/wiki/introduction)
+  * [zabbix 基本概念](https://github.com/BillWang139967/zabbix_manager/wiki/zabbix_concept)
   * [安装及配置](https://github.com/BillWang139967/zabbix_manager/wiki/install)
 * zabbix_manager
   * zabbix_api 使用
