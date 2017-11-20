@@ -67,7 +67,7 @@ password = zabbix-------------------zabbix web管理员密码
 ```
 ### 2.3 额外配置
 
-搭建zabbix server时使用的`lnmp`(即前端使用的nginx)时则不需要进行以下操作，前端使用的`apache`时需要进行操作
+搭建zabbix server时使用的`lnmp`(**即前端使用的nginx时则不需要进行以下操作**)，前端使用的`apache`时需要进行操作
     
 配置文件:/etc/zabbix_tool/zabbix_setting.ini
 
