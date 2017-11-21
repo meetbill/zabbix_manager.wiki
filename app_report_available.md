@@ -104,6 +104,22 @@ X为item的delay值
 
 在程序中重点需要处理，第一个值为0或者1，和最后一个值是0或者1的部分，中间部分都是使用0的时间点减去1的时间点的值
 
+#### 3.2.1 api 参数说明
+
+> * expandDescription(值为 1):以触发器的名称扩展宏.
+> * monitored(值为 1):只返回所属被监控主机启用触发器，且包含已启用的监控项.
+
+#### 3.2.2 官方处理数据说明
+
+```
+//report2.php 385行
+$availability = calculateAvailability(
+      $trigger['triggerid'],
+      getRequest('filter_timesince'),
+      getRequest('filter_timetill')
+);
+```
+
 ## 4 提示
 
 (1)不加条件项时默认输出所有主机信息，如果有特定选择可以选择以下方式
