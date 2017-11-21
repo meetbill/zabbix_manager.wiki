@@ -118,6 +118,10 @@ $availability = calculateAvailability(
       getRequest('filter_timesince'),
       getRequest('filter_timetill')
 );
+
+//include/triggers.inc.php 1002行
+
+
 ```
 
 ## 4 提示
