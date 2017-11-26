@@ -120,8 +120,15 @@ $availability = calculateAvailability(
 );
 
 //include/triggers.inc.php 1002行
+function calculateAvailability($triggerId, $startTime, $endTime)
 
-
+(1)计算区间之前的状态
+```
+#### 3.2.3 踩过的坑
+获取可用性报表区间前的状态时，降序参数中使用"desc"无反应，使用"DESC"可以
+```
+"sortfield":["clock", "eventid"],
+"sortorder":"DESC"
 ```
 
 ## 4 提示
