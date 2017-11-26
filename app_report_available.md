@@ -123,6 +123,7 @@ $availability = calculateAvailability(
 function calculateAvailability($triggerId, $startTime, $endTime)
 
 (1)计算区间之前的状态
+   event 状态为字符串"0"(正常)，"1"(异常)
 ```
 #### 3.2.3 踩过的坑
 获取可用性报表区间前的状态时，降序参数中使用"desc"无反应，使用"DESC"可以
