@@ -1,4 +1,13 @@
 ## zabbix 安装后一键配置
+<!-- vim-markdown-toc GFM -->
+* [1 功能说明](#1-功能说明)
+    * [1.1 配置内容](#11-配置内容)
+    * [1.2 脚本位置及脚本内容](#12-脚本位置及脚本内容)
+* [2 实践](#2-实践)
+    * [2.1 场景](#21-场景)
+    * [2.2 操作](#22-操作)
+
+<!-- vim-markdown-toc -->
 ## 1 功能说明
 ### 1.1 配置内容
 一键配置主要是配置以下内容
@@ -61,5 +70,3 @@ zabbix_api action_trigger_create "trigger_action" "op_group" "alerts"
    ```
    zabbix_api hosts_template_link "业务-Mongodb-自动发现" --hostid 10108或者主机名
    ```
-
-
