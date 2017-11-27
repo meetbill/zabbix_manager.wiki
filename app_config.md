@@ -13,7 +13,7 @@
 脚本位置：/opt/ZabbixTool/scripts/init/init.sh
 ```
 #!/bin/bash
-zabbix_api action_autoreg_create "ceshi_action" "Linux servers"
+zabbix_api action_autoreg_create "ceshi_action" "Linux" "Linux servers"
 zabbix_api mediatype_create alerts alerts.py
 zabbix_api usergroup_create "op_group" "Linux servers"
 zabbix_api user_create op 123456 "op_group" alerts "ceshi@qq.com"
