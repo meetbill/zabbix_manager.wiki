@@ -40,7 +40,7 @@
     * [获取 zabbix 信息主动上报到其他监控服务](https://github.com/BillWang139967/zabbix_manager/wiki/app_active_reporting)
 * 拓展阅读
   * [zabbix_manager 中使用的 python 奇淫技巧](https://github.com/BillWang139967/zabbix_manager/wiki/python_skill)
-  * [如何进行二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/hoto_dev)
+  * [如何进行二次开发(zabbix_manager 与其他项目进行对接)](https://github.com/BillWang139967/zabbix_manager/wiki/hoto_dev)
   * [相关项目链接](https://github.com/BillWang139967/zabbix_manager/wiki/link)
   * see at [share.zabbix.com](https://share.zabbix.com/dir-libraries/zabbix-manager)
 * 待做事项及更新列表
