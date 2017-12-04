@@ -6,6 +6,8 @@
 * [2 报表](#2-报表)
     * [2.1 服务器可用性报表1](#21-服务器可用性报表1)
     * [2.2 服务器可用性报表2](#22-服务器可用性报表2)
+        * [2.2.1 使用方法](#221-使用方法)
+        * [2.2.2 指定特定的 item 进行输出](#222-指定特定的-item-进行输出)
 * [3 内部算法](#3-内部算法)
     * [3.1 服务器可用性报表1](#31-服务器可用性报表1)
     * [3.2 服务器可用性报表2](#32-服务器可用性报表2)
@@ -36,7 +38,9 @@ report 包括以下内容
 ![Screenshot](https://github.com/BillWang139967/zabbix_manager/raw/master/images/report_available_xls.jpg)
 
 ### 2.2 服务器可用性报表2
+服务器可用性报表2 为界面上可用性报表的输出
 
+#### 2.2.1 使用方法
 ```
 #zabbix_api --report_available2 "2016-07-01 00:00:00" "2016-09-01 00:00:00" --hostid 10105 --table
 
@@ -74,8 +78,21 @@ zabbix界面上显示
 
 ![Screenshot](https://github.com/BillWang139967/zabbix_manager/raw/master/images/report_available_table3.jpg)
 
-输出显示时加--xls ceshi.xls可以导出excel文件，如下
+输出显示时加--xls ceshi.xls可以导出excel文件
 
+#### 2.2.2 指定特定的 item 进行输出
+```
+[root@meetbill ~]# echo agent.ping >> item_list
+[root@meetbill ~]# zabbix_api --report_available2 "2017-11-01 00:00:00" "2017-12-01 00:00:00"  --table  --item_key /root/item_list 
+zabbix_manager:[1.4.04]
+ALL
++Availability report+-----------------+----------------------------------------------------------------+----------+----------+-----------+
+| hostname          | ip              | Name                                                           | Problems | OK       | prevvalue |
++-------------------+-----------------+----------------------------------------------------------------+----------+----------+-----------+
+| Zabbix server     | 127.0.0.1       | Zabbix agent on Zabbix server is unreachable for 5 minutes     | 0        | 100%     | 1         |
+| zabbix ceshi      | 127.0.0.2       | Zabbix agent on Zabbix ceshi  is unreachable for 5 minutes     | 2%       | 98%      | 1         |
++-------------------+-----------------+----------------------------------------------------------------+----------+----------+-----------+
+```
 
 ## 3 内部算法
 
