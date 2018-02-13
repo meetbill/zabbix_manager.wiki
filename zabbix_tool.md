@@ -36,3 +36,10 @@ Usage:
 > * hostname_ip：key 为主机名，value 为 IP
 > * hostname_key: key 为主机名，value 为对应主机的监控项 key 列表(特定 application)
 > * service_key: key 为监控项的 key ， value 为监控项名称(根据监控项 key 生成的名字)
+
+### 2.2 Status 输出异常主机和正常主机
+应用场景：Zabbix 获取后的数据主动上报到第三方监控平台，获取异常主机信息，异常主机单独处理，其他主机则直接将所有监控项生成对应格式文件，同时监控项状态为 OK
+
+程序调用流程
+> * (1) host_list=zabbix.host_list() 获取所有机器列表
+> * (2) issues_dict = zabbix.issues() 获取异常信息字典，字典的 key 为异常主机主机名，value 为主机异常的监控项 key 列表
