@@ -18,9 +18,9 @@
     * [切换 Zabbix 机器](https://github.com/BillWang139967/zabbix_manager/wiki/api_alter)
     * [Application 查询(根据 Application 导出报表时使用)](https://github.com/BillWang139967/zabbix_manager/wiki/api_application)
     * [Item 查询](https://github.com/BillWang139967/zabbix_manager/wiki/api_item)  
-  * zabbix_menu
+  * Zabbix_menu(shell 调用 zabbix_api 进行方便管理)
     * [Zabbix_menu 使用](https://github.com/BillWang139967/zabbix_manager/wiki/sh_menu)
-  * zabbix_tool
+  * Zabbix_tool(python 调用 zabbix_api 进行二次开发)
     * [Zabbix_tool 使用](https://github.com/BillWang139967/zabbix_manager/wiki/zabbix_tool)
 * 应用场景
   * 配置
