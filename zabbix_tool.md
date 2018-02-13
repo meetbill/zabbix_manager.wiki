@@ -25,6 +25,7 @@ Usage:
 ## 2 功能说明
 ### 2.1 Create_config 生成所有主机特定应用名对应的 key 列表
 应用场景：Zabbix 获取后的数据主动上报到第三方监控平台，并且每台机器上报的监控项在第三方平台上有固定格式名词和上报格式
+
 程序调用流程
 > * (1) 读取 /etc/zabbix_tool/zabbix_tool.ini 列表获取应用名列表机器输出文件位置
 > * (2) 调用 zabbix_api 的 host_list 接口获取所有机器列表
