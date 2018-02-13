@@ -29,6 +29,7 @@ Usage:
 > * (2) 调用 zabbix_api 的 host_list 接口获取所有机器列表
 > * (3) 依次对每台机器调用 zabbix_api 的 item_list 获取此机器对应 application 的 key 列表
 > * (4) 以 python 字典的形式输出到配置文件中，默认输出到 `/etc/monit_config.py`
+
 输出的文件包括以下字典
 > * hostname_ip：key 为主机名，value 为 IP
 > * hostname_key: key 为主机名，value 为对应主机的监控项 key 列表(特定 application)
