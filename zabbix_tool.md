@@ -3,7 +3,8 @@
 <!-- vim-markdown-toc GFM -->
 * [1 使用](#1-使用)
 * [2 功能说明](#2-功能说明)
-    * [2.1 create_config 生成所有主机特定应用名对应的 key 列表](#21-create_config-生成所有主机特定应用名对应的-key-列表)
+    * [2.1 Create_config 生成所有主机特定应用名对应的 key 列表](#21-create_config-生成所有主机特定应用名对应的-key-列表)
+    * [2.2 Status 输出异常主机和正常主机](#22-status-输出异常主机和正常主机)
 
 <!-- vim-markdown-toc -->
 
@@ -43,3 +44,4 @@ Usage:
 程序调用流程
 > * (1) host_list=zabbix.host_list() 获取所有机器列表
 > * (2) issues_dict = zabbix.issues() 获取异常信息字典，字典的 key 为异常主机主机名，value 为主机异常的监控项 key 列表
+
