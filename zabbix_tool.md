@@ -8,7 +8,7 @@
 
 <!-- vim-markdown-toc -->
 
-zabbix_tool 是使用 python 直接调用 `zabbix_api`
+zabbix_tool 是使用 python 直接调用 `zabbix_api`，程序文件为 `/opt/ZabbixTool/main.py`
 
 ## 1 使用
 直接输入 `zabbix_tool` 时会输出可执行的函数列表
