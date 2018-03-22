@@ -82,6 +82,10 @@ zabbix_api hostgroup_get --table
 ```
 有 404 错误时，请使用以下方法测试下
 ```
-curl -i http://IP:端口/api_jsonrpc.php
-curl -i http://IP:端口/zabbix/api_jsonrpc.php
+#curl -sL -w "%{http_code}\n" http://IP:端口/api_jsonrpc.php
+如果返回 412 则 zabbix_setting.ini 中 apache=False
+
+curl -sL -w "%{http_code}\n" http://IP:端口/zabbix/api_jsonrpc.php
+如果返回 412 则 zabbix_setting.ini 中 apache=True
 ```
+正常
