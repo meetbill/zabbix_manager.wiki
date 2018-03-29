@@ -36,9 +36,8 @@
 > * [查看机器指定挂载点使用情况(/使用率/总空间/使用量/机器链接状态)](https://github.com/BillWang139967/zabbix_manager/wiki/dev_hosts_device)
 > * [预估 MySQL 使用空间](https://github.com/BillWang139967/zabbix_manager/wiki/app_mysql)
 ### 3.4 二次开发
-> * [如何进行二次开发(Zabbix_manager 与其他项目进行对接)](https://github.com/BillWang139967/zabbix_manager/wiki/hoto_dev)
+> * [与其他监控项目进行对接二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/hoto_dev)
 > * [日常使用报表二次开发](https://github.com/BillWang139967/zabbix_manager/wiki/sec_dev)
-> * [获取 Zabbix 信息主动上报到其他监控服务](https://github.com/BillWang139967/zabbix_manager/wiki/app_active_reporting)
 ## 4 拓展阅读
 * [Zabbix_manager 中使用的 python 奇淫技巧](https://github.com/BillWang139967/zabbix_manager/wiki/python_skill)
 * [相关项目链接](https://github.com/BillWang139967/zabbix_manager/wiki/link)
