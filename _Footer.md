@@ -3,4 +3,4 @@
 > * (1) 微信添加 zabbix_china（Zabbix_Z小秘）备注说明：（王斌 zabbix_manager）
 > * (2) 然后让 `Zabbix_Z小秘` 拉入`Zabbix 开源社区群` 即可
 
-![zabbix](https://github.com/BillWang139967/zabbix_manager/blob/master/images/wiki/zabbix_community.png)
+![zabbix](https://github.com/meetbill/zabbix_manager/blob/master/images/wiki/zabbix_community.png)
