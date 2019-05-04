@@ -23,16 +23,16 @@
 ## 1 安装
 ### 1.1 git 下载
 ```
-#git clone https://github.com/BillWang139967/zabbix_manager.git
+#git clone https://github.com/meetbill/zabbix_manager.git
 #cd zabbix_manager
 #sh start.sh
 ```
 常见问题
 git clone 失败
 ```
-[root@localhost ~]# git clone https://github.com/BillWang139967/zabbix_manager.git
+[root@localhost ~]# git clone https://github.com/meetbill/zabbix_manager.git
 Initialized empty Git repository in /root/zabbix_manager/.git/
-error:  while accessing https://github.com/BillWang139967/Vim.git/info/refs
+error:  while accessing https://github.com/meetbill/Vim.git/info/refs
 fatal: HTTP request failed
 ```
 解决方法
@@ -41,7 +41,7 @@ fatal: HTTP request failed
 ```
 ### 1.2 curl 下载
 ```
-#curl -o zabbix_manager.zip https://codeload.github.com/BillWang139967/zabbix_manager/zip/master
+#curl -o zabbix_manager.zip https://codeload.github.com/meetbill/zabbix_manager/zip/master
 #unzip zabbix_manager.zip
 ```
 ## 2 配置
