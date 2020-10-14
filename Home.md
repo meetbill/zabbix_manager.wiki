@@ -41,6 +41,7 @@
 ## 4 拓展阅读
 * [Zabbix_manager 中使用的 python 奇淫技巧](https://github.com/BillWang139967/zabbix_manager/wiki/python_skill)
 * [相关项目链接](https://github.com/BillWang139967/zabbix_manager/wiki/link)
+* [Zabbix MySQL 表](https://github.com/meetbill/zabbix_manager/wiki/zabbix_mysql)
 * See at [share.zabbix.com](https://share.zabbix.com/dir-libraries/zabbix-manager)
 ## 5 待做事项及更新列表
 * [Todo](https://github.com/BillWang139967/zabbix_manager/wiki/todo)
